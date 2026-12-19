@@ -1,0 +1,351 @@
+text,intent,source
+internet saya mati total dari pagi,NO_INTERNET,seed_llm_v1
+inet mati total kak dari semalem,NO_INTERNET,seed_llm_v1
+wifi nyambung tapi gak ada internet sama sekali,NO_INTERNET,seed_llm_v1
+lampu LOS di modem merah kedip kedip,NO_INTERNET,seed_llm_v1
+"lampu los nyala merah, internet ga bisa",NO_INTERNET,seed_llm_v1
+tidak bisa browsing sama sekali sejak jam 7,NO_INTERNET,seed_llm_v1
+"internet mati, tv juga mati, telepon rumah juga mati",NO_INTERNET,seed_llm_v1
+semua layanan indihome mati total,NO_INTERNET,seed_llm_v1
+"gak bisa buka web apapun, padahal wifi konek",NO_INTERNET,seed_llm_v1
+hp nyambung ke wifi tapi tulisannya no internet,NO_INTERNET,seed_llm_v1
+laptop bilang connected no internet access,NO_INTERNET,seed_llm_v1
+internet down total min tolong dicek,NO_INTERNET,seed_llm_v1
+indihome saya mati dari kemarin sore belum nyala lagi,NO_INTERNET,seed_llm_v1
+udah 2 hari internet ga bisa dipake sama sekali,NO_INTERNET,seed_llm_v1
+"koneksi hilang total, semua device gak bisa internetan",NO_INTERNET,seed_llm_v1
+wifi ada tapi internetnya ga jalan,NO_INTERNET,seed_llm_v1
+kenapa internet saya mati total ya kak,NO_INTERNET,seed_llm_v1
+"dari subuh internet mati, saya mau kerja jadi terganggu",NO_INTERNET,seed_llm_v1
+"inet ilang total, lampu pon juga mati",NO_INTERNET,seed_llm_v1
+"internet nggak bisa diakses, lampu internet di modem mati",NO_INTERNET,seed_llm_v1
+lampu internet di modem tidak menyala,NO_INTERNET,seed_llm_v1
+tidak ada koneksi internet sama sekali di rumah,NO_INTERNET,seed_llm_v1
+internet saya putus total setelah hujan deras,NO_INTERNET,seed_llm_v1
+abis listrik padam internetnya ga nyala lagi,NO_INTERNET,seed_llm_v1
+semua perangkat tidak bisa konek internet,NO_INTERNET,seed_llm_v1
+gabisa internetan dr td pagi gmn ini,NO_INTERNET,seed_llm_v1
+"mati total min, anak saya ga bisa sekolah online",NO_INTERNET,seed_llm_v1
+internet mati padahal sudah bayar tagihan,NO_INTERNET,seed_llm_v1
+"browser cuma muter terus terus gak kebuka, wifi tersambung",NO_INTERNET,seed_llm_v1
+tidak bisa terhubung ke internet sejak tadi malam,NO_INTERNET,seed_llm_v1
+modem nyala normal tapi tidak bisa internet,NO_INTERNET,seed_llm_v1
+"lampu merah di modem, internet mati",NO_INTERNET,seed_llm_v1
+"kabel fiber di depan rumah putus, internet mati",NO_INTERNET,seed_llm_v1
+kabel optik kena tebang pohon jadi internet mati,NO_INTERNET,seed_llm_v1
+internet mati setelah ada galian di depan rumah,NO_INTERNET,seed_llm_v1
+"gangguan total kak, tidak bisa akses apapun",NO_INTERNET,seed_llm_v1
+status wifi terhubung tapi tanpa internet,NO_INTERNET,seed_llm_v1
+"aplikasi apa pun ga ada yang jalan, internet mati",NO_INTERNET,seed_llm_v1
+tolong internet saya mati total dari jam 3,NO_INTERNET,seed_llm_v1
+"internet rumah mati, cuma bisa pake kuota hp",NO_INTERNET,seed_llm_v1
+ga ada sinyal internet sama sekali di modem,NO_INTERNET,seed_llm_v1
+"koneksi internetnya hilang, cuma ada lampu power",NO_INTERNET,seed_llm_v1
+inet modar kak dari pagi,NO_INTERNET,seed_llm_v1
+"nggak bisa browsing, youtube juga ga bisa",NO_INTERNET,seed_llm_v1
+sejak kemarin internet tidak berfungsi,NO_INTERNET,seed_llm_v1
+internet off total padahal modem udah direstart,NO_INTERNET,seed_llm_v1
+sudah restart modem berkali kali tetap tidak ada internet,NO_INTERNET,seed_llm_v1
+internetnya ga nyala lagi semenjak mati lampu,NO_INTERNET,seed_llm_v1
+"internet di kantor saya mati total, pakai indihome",NO_INTERNET,seed_llm_v1
+lampu los berkedip merah terus dari tadi,NO_INTERNET,seed_llm_v1
+"mati total, padahal kemarin masih normal",NO_INTERNET,seed_llm_v1
+wifi indihome ga ada akses internet,NO_INTERNET,seed_llm_v1
+"internet tidak bisa dipakai, semua website gagal dimuat",NO_INTERNET,seed_llm_v1
+dns probe finished no internet terus muncul,NO_INTERNET,seed_llm_v1
+"tidak bisa login internet, gagal koneksi terus",NO_INTERNET,seed_llm_v1
+internet ga bisa dipake buat apa apa,NO_INTERNET,seed_llm_v1
+"pagi ini internet saya mati, mohon bantuannya",NO_INTERNET,seed_llm_v1
+internet hilang total pas lagi meeting,NO_INTERNET,seed_llm_v1
+sudah 5 jam internet mati belum ada perbaikan,NO_INTERNET,seed_llm_v1
+malam ini internetnya mati total,NO_INTERNET,seed_llm_v1
+"inet mati tv mati, cuma telepon yang nyala",NO_INTERNET,seed_llm_v1
+"koneksi putus total, nggak nyambung lagi sampai sekarang",NO_INTERNET,seed_llm_v1
+"modem gak dapet internet, lampu internetnya mati",NO_INTERNET,seed_llm_v1
+indihome lagi gangguan ya? internet saya mati,NO_INTERNET,seed_llm_v1
+"mohon dicek, internet tidak bisa digunakan sejak pagi",NO_INTERNET,seed_llm_v1
+nyambung wifi tapi semua aplikasi bilang tidak ada koneksi,NO_INTERNET,seed_llm_v1
+internetnya mati min tolong cepat diperbaiki,NO_INTERNET,seed_llm_v1
+ga bisa buka google sama sekali,NO_INTERNET,seed_llm_v1
+akses internet hilang di semua hp dan laptop,NO_INTERNET,seed_llm_v1
+internet mati total sejak tiang di depan rumah roboh,NO_INTERNET,seed_llm_v1
+internet lemot banget dari tadi pagi,INTERNET_LAMBAT,seed_llm_v1
+inet lelet parah kak,INTERNET_LAMBAT,seed_llm_v1
+wifi lambat banget pas malam hari,INTERNET_LAMBAT,seed_llm_v1
+buka youtube buffering terus,INTERNET_LAMBAT,seed_llm_v1
+loading web lama banget padahal sinyal penuh,INTERNET_LAMBAT,seed_llm_v1
+speedtest cuma 2 mbps padahal paket 50 mbps,INTERNET_LAMBAT,seed_llm_v1
+kecepatan internet tidak sesuai paket,INTERNET_LAMBAT,seed_llm_v1
+"main game ping tinggi terus, lag parah",INTERNET_LAMBAT,seed_llm_v1
+"download pelan banget, cuma ratusan kb",INTERNET_LAMBAT,seed_llm_v1
+internet bisa tapi lemot sekali,INTERNET_LAMBAT,seed_llm_v1
+streaming netflix patah patah karena lambat,INTERNET_LAMBAT,seed_llm_v1
+video call ngelag terus karena internet lambat,INTERNET_LAMBAT,seed_llm_v1
+upload file ke drive lama banget,INTERNET_LAMBAT,seed_llm_v1
+internet lambat sejak seminggu terakhir,INTERNET_LAMBAT,seed_llm_v1
+tiap jam 7 malam internet jadi lemot,INTERNET_LAMBAT,seed_llm_v1
+kok internet saya pelan ya akhir akhir ini,INTERNET_LAMBAT,seed_llm_v1
+buka instagram aja loadingnya lama,INTERNET_LAMBAT,seed_llm_v1
+wifi lemot bgt min ga kayak biasanya,INTERNET_LAMBAT,seed_llm_v1
+speed cuma seperempat dari paket yang saya bayar,INTERNET_LAMBAT,seed_llm_v1
+"internet kayak siput, lambat sekali",INTERNET_LAMBAT,seed_llm_v1
+zoom sering freeze karena koneksi lambat,INTERNET_LAMBAT,seed_llm_v1
+tv indihome loading 10% terus ga masuk masuk,INTERNET_LAMBAT,seed_llm_v1
+useetv muncul error 1305 loading lama,INTERNET_LAMBAT,seed_llm_v1
+"tv loading 80% terus berhenti, kode 1302",INTERNET_LAMBAT,seed_llm_v1
+siaran tv nya lama loadingnya,INTERNET_LAMBAT,seed_llm_v1
+internet bisa dipakai tapi lambat dan berat,INTERNET_LAMBAT,seed_llm_v1
+browsing lambat padahal yang pakai cuma saya,INTERNET_LAMBAT,seed_llm_v1
+kecepatan turun drastis dari kemarin,INTERNET_LAMBAT,seed_llm_v1
+lemot pol internet rumah saya,INTERNET_LAMBAT,seed_llm_v1
+kenapa internet jadi lambat setelah hujan,INTERNET_LAMBAT,seed_llm_v1
+"game online delay parah, ping sampai 300",INTERNET_LAMBAT,seed_llm_v1
+loading lama banget di semua aplikasi,INTERNET_LAMBAT,seed_llm_v1
+"internetnya pelan, buka email aja lama",INTERNET_LAMBAT,seed_llm_v1
+paket 100 mbps tapi speednya cuma 10,INTERNET_LAMBAT,seed_llm_v1
+streaming youtube 360p aja masih buffering,INTERNET_LAMBAT,seed_llm_v1
+wifi lemot di kamar maupun di dekat modem,INTERNET_LAMBAT,seed_llm_v1
+unduhan game lama sekali selesainya,INTERNET_LAMBAT,seed_llm_v1
+internet kantor lambat bikin kerjaan terhambat,INTERNET_LAMBAT,seed_llm_v1
+akses internet berat dan lamban,INTERNET_LAMBAT,seed_llm_v1
+"lemot banget min, tolong dicek kecepatannya",INTERNET_LAMBAT,seed_llm_v1
+koneksi lambat kak dari 3 hari lalu,INTERNET_LAMBAT,seed_llm_v1
+buka website berita loadingnya muter terus lama baru kebuka,INTERNET_LAMBAT,seed_llm_v1
+internet lambat waktu jam sibuk,INTERNET_LAMBAT,seed_llm_v1
+speed internet anjlok,INTERNET_LAMBAT,seed_llm_v1
+sinyal wifi full tapi lemotnya minta ampun,INTERNET_LAMBAT,seed_llm_v1
+kok lelet ya inet nya,INTERNET_LAMBAT,seed_llm_v1
+internet tidak secepat biasanya,INTERNET_LAMBAT,seed_llm_v1
+nonton bola online buffering terus karena lambat,INTERNET_LAMBAT,seed_llm_v1
+download speed kecil sekali,INTERNET_LAMBAT,seed_llm_v1
+"kualitas internet menurun, jadi pelan",INTERNET_LAMBAT,seed_llm_v1
+"tiktok ga bisa diputar lancar, loading terus",INTERNET_LAMBAT,seed_llm_v1
+kirim foto di whatsapp lama banget kekirimnya,INTERNET_LAMBAT,seed_llm_v1
+lambat sekali sejak pindah paket,INTERNET_LAMBAT,seed_llm_v1
+"internetnya berat, halaman kebuka setengah setengah",INTERNET_LAMBAT,seed_llm_v1
+saya cek speedtest hasilnya jauh di bawah paket,INTERNET_LAMBAT,seed_llm_v1
+kecepatan internet saya rendah sekali hari ini,INTERNET_LAMBAT,seed_llm_v1
+"pas malam internetnya lemot, pagi normal",INTERNET_LAMBAT,seed_llm_v1
+internet slow banget gaes eh kak,INTERNET_LAMBAT,seed_llm_v1
+kenapa internet lemot terus padahal udah restart modem,INTERNET_LAMBAT,seed_llm_v1
+uploadnya pelan banget padahal mau kirim tugas,INTERNET_LAMBAT,seed_llm_v1
+ping game tinggi dan sering lag,INTERNET_LAMBAT,seed_llm_v1
+"internetnya lelet, buka maps aja lama",INTERNET_LAMBAT,seed_llm_v1
+jaringan indihome lambat di rumah saya,INTERNET_LAMBAT,seed_llm_v1
+"speednya kecil min, ga sesuai yang dijanjikan",INTERNET_LAMBAT,seed_llm_v1
+loading lama tiap buka aplikasi bank,INTERNET_LAMBAT,seed_llm_v1
+internet bisa tapi lamban banget,INTERNET_LAMBAT,seed_llm_v1
+streaming jadi blur karena internet lambat,INTERNET_LAMBAT,seed_llm_v1
+useetv sering muter muter loading,INTERNET_LAMBAT,seed_llm_v1
+lemotnya kebangetan dari kemarin,INTERNET_LAMBAT,seed_llm_v1
+browsing jadi lambat semenjak tadi siang,INTERNET_LAMBAT,seed_llm_v1
+internet putus putus terus dari kemarin,KONEKSI_TIDAK_STABIL,seed_llm_v1
+inet putus2 trs min,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi sering putus nyambung,KONEKSI_TIDAK_STABIL,seed_llm_v1
+wifi kadang bisa kadang mati,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet hilang timbul tiap beberapa menit,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"koneksi tidak stabil, sebentar nyambung sebentar putus",KONEKSI_TIDAK_STABIL,seed_llm_v1
+lagi main game tiba tiba disconnect terus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+video call sering putus di tengah jalan,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet putus setiap 10 menit sekali,KONEKSI_TIDAK_STABIL,seed_llm_v1
+modem sering restart sendiri jadi internet putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi naik turun ga stabil,KONEKSI_TIDAK_STABIL,seed_llm_v1
+sinyal internet keluar masuk,KONEKSI_TIDAK_STABIL,seed_llm_v1
+zoom keluar sendiri karena koneksi putus putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet intermittent sejak hujan kemarin,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"kadang nyambung kadang enggak, bikin kesel",KONEKSI_TIDAK_STABIL,seed_llm_v1
+live tv putus putus gambarnya,KONEKSI_TIDAK_STABIL,seed_llm_v1
+siaran tv indihome putus putus dan berhenti,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi suka drop tiba tiba,KONEKSI_TIDAK_STABIL,seed_llm_v1
+packet loss tinggi pas main game,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet sering dc sendiri,KONEKSI_TIDAK_STABIL,seed_llm_v1
+wifi sering terputus dari hp,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internetnya putus nyambung terus dari pagi,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksinya on off on off,KONEKSI_TIDAK_STABIL,seed_llm_v1
+tiap malam internet putus beberapa kali,KONEKSI_TIDAK_STABIL,seed_llm_v1
+baru nyambung sebentar langsung putus lagi,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"internet tidak stabil, sering hilang sebentar",KONEKSI_TIDAK_STABIL,seed_llm_v1
+lagi download tiba tiba gagal karena koneksi putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi internet saya labil,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"jaringan sering putus, kerja jadi terganggu",KONEKSI_TIDAK_STABIL,seed_llm_v1
+putus putus parah kak tolong dicek,KONEKSI_TIDAK_STABIL,seed_llm_v1
+streaming berhenti berhenti karena koneksi hilang timbul,KONEKSI_TIDAK_STABIL,seed_llm_v1
+lampu internet di modem kadang mati kadang nyala,KONEKSI_TIDAK_STABIL,seed_llm_v1
+wifi muncul hilang muncul hilang,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet suka mati sebentar lalu hidup lagi,KONEKSI_TIDAK_STABIL,seed_llm_v1
+sering disconnect dari server game,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi gak stabil sejak seminggu ini,KONEKSI_TIDAK_STABIL,seed_llm_v1
+kenapa internet saya putus putus ya,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet ngedrop tiap jam tertentu,KONEKSI_TIDAK_STABIL,seed_llm_v1
+nyambungnya cuma sebentar sebentar,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet sering kehilangan koneksi,KONEKSI_TIDAK_STABIL,seed_llm_v1
+jaringan wifi indihome tidak stabil,KONEKSI_TIDAK_STABIL,seed_llm_v1
+hampir tiap jam koneksinya putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+pas lagi meeting koneksi tiba tiba putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet putus sambung terus menerus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi suka ilang beberapa detik,KONEKSI_TIDAK_STABIL,seed_llm_v1
+tv indihome sering freeze dan putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+wifi kadang ada internet kadang tidak,KONEKSI_TIDAK_STABIL,seed_llm_v1
+jaringan putus putus kalau hujan,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet sering terputus sendiri tanpa sebab,KONEKSI_TIDAK_STABIL,seed_llm_v1
+game sering reconnecting karena internet ga stabil,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"koneksi ga konsisten, kadang lancar kadang hilang",KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet sering mati sebentar sebentar,KONEKSI_TIDAK_STABIL,seed_llm_v1
+streaming sering berhenti karena sinyal hilang,KONEKSI_TIDAK_STABIL,seed_llm_v1
+putus nyambung mulu dari tadi siang,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi indihome saya sering drop,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"intermitten kak, internetnya timbul tenggelam",KONEKSI_TIDAK_STABIL,seed_llm_v1
+wifi sering putus sambung di semua perangkat,KONEKSI_TIDAK_STABIL,seed_llm_v1
+lampu los kadang muncul sebentar lalu hilang,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet stabilnya cuma sebentar terus putus lagi,KONEKSI_TIDAK_STABIL,seed_llm_v1
+sinyal internet tidak stabil dari kemarin malam,KONEKSI_TIDAK_STABIL,seed_llm_v1
+akses internet sering terputus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+kalau siang sering putus putus internetnya,KONEKSI_TIDAK_STABIL,seed_llm_v1
+panggilan whatsapp sering putus karena internet,KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksinya sering hilang padahal modem nyala,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internetnya kedap kedip nyambungnya,KONEKSI_TIDAK_STABIL,seed_llm_v1
+download sering gagal di tengah karena putus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+internet tiba tiba hilang lalu balik sendiri,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"putus putus terus min, capek",KONEKSI_TIDAK_STABIL,seed_llm_v1
+koneksi suka terputus waktu dipakai banyak orang,KONEKSI_TIDAK_STABIL,seed_llm_v1
+jaringan internet saya on off terus,KONEKSI_TIDAK_STABIL,seed_llm_v1
+"modem saya rusak, tidak mau menyala",GANGGUAN_PERANGKAT,seed_llm_v1
+"modem mati total, lampu power gak nyala",GANGGUAN_PERANGKAT,seed_llm_v1
+"ont mati, colokan sudah dicek",GANGGUAN_PERANGKAT,seed_llm_v1
+adaptor modem rusak kayaknya,GANGGUAN_PERANGKAT,seed_llm_v1
+modem panas banget lalu mati sendiri,GANGGUAN_PERANGKAT,seed_llm_v1
+"nama wifi saya hilang, ga muncul di hp",GANGGUAN_PERANGKAT,seed_llm_v1
+ssid tidak muncul di daftar wifi,GANGGUAN_PERANGKAT,seed_llm_v1
+wifi muncul tapi gak bisa disambungin,GANGGUAN_PERANGKAT,seed_llm_v1
+nama wifi ada tapi gagal terhubung terus,GANGGUAN_PERANGKAT,seed_llm_v1
+"lupa password wifi, gimana cara gantinya",GANGGUAN_PERANGKAT,seed_llm_v1
+mau ganti password wifi indihome,GANGGUAN_PERANGKAT,seed_llm_v1
+"password wifi saya diganti orang, ga bisa masuk",GANGGUAN_PERANGKAT,seed_llm_v1
+remote tv indihome rusak,GANGGUAN_PERANGKAT,seed_llm_v1
+remote stb ga berfungsi padahal baterai baru,GANGGUAN_PERANGKAT,seed_llm_v1
+"stb indihome rusak, tidak bisa nyala",GANGGUAN_PERANGKAT,seed_llm_v1
+"set top box mati, tv tidak ada siaran",GANGGUAN_PERANGKAT,seed_llm_v1
+"tv tulisan no signal, kabel hdmi sudah dicolok",GANGGUAN_PERANGKAT,seed_llm_v1
+hdmi stb tidak terdeteksi di tv,GANGGUAN_PERANGKAT,seed_llm_v1
+"access point mati, wifi lantai 2 hilang",GANGGUAN_PERANGKAT,seed_llm_v1
+router tambahan saya mati,GANGGUAN_PERANGKAT,seed_llm_v1
+kabel lan dari modem tidak berfungsi,GANGGUAN_PERANGKAT,seed_llm_v1
+port lan modem ga bisa dipakai,GANGGUAN_PERANGKAT,seed_llm_v1
+sharing wifi ke perangkat lain bermasalah,GANGGUAN_PERANGKAT,seed_llm_v1
+modem bunyi dan bau gosong,GANGGUAN_PERANGKAT,seed_llm_v1
+"modem kena petir, sekarang mati",GANGGUAN_PERANGKAT,seed_llm_v1
+lampu power modem merah,GANGGUAN_PERANGKAT,seed_llm_v1
+modem restart restart sendiri terus,GANGGUAN_PERANGKAT,seed_llm_v1
+tolong kirim teknisi buat cek modem saya,GANGGUAN_PERANGKAT,seed_llm_v1
+minta petugas datang untuk ganti modem,GANGGUAN_PERANGKAT,seed_llm_v1
+"mohon teknisi datang, perangkat saya bermasalah",GANGGUAN_PERANGKAT,seed_llm_v1
+"stb perlu dicek teknisi, sering hang",GANGGUAN_PERANGKAT,seed_llm_v1
+stb hang di logo terus,GANGGUAN_PERANGKAT,seed_llm_v1
+"wifi hanya bisa dipakai 1 hp, yang lain ga bisa konek",GANGGUAN_PERANGKAT,seed_llm_v1
+hp baru ga bisa konek ke wifi indihome,GANGGUAN_PERANGKAT,seed_llm_v1
+modem jatuh dan sekarang ga nyala,GANGGUAN_PERANGKAT,seed_llm_v1
+tombol power modem rusak,GANGGUAN_PERANGKAT,seed_llm_v1
+ga ada lampu sama sekali di modem,GANGGUAN_PERANGKAT,seed_llm_v1
+kabel adaptor modem putus digigit tikus,GANGGUAN_PERANGKAT,seed_llm_v1
+jangkauan wifi dari modem kecil sekali,GANGGUAN_PERANGKAT,seed_llm_v1
+wifi 5ghz tidak muncul lagi,GANGGUAN_PERANGKAT,seed_llm_v1
+modem lama mau minta diganti yang baru,GANGGUAN_PERANGKAT,seed_llm_v1
+lampu wlan di modem mati,GANGGUAN_PERANGKAT,seed_llm_v1
+perangkat modem saya error,GANGGUAN_PERANGKAT,seed_llm_v1
+ont tidak hidup walaupun sudah ganti stopkontak,GANGGUAN_PERANGKAT,seed_llm_v1
+remote ga bisa ganti channel,GANGGUAN_PERANGKAT,seed_llm_v1
+stb indihome ga mau booting,GANGGUAN_PERANGKAT,seed_llm_v1
+"layar tv hitam, stb lampunya merah",GANGGUAN_PERANGKAT,seed_llm_v1
+wifi muncul tapi minta password terus padahal benar,GANGGUAN_PERANGKAT,seed_llm_v1
+gak bisa login ke halaman modem 192.168.1.1,GANGGUAN_PERANGKAT,seed_llm_v1
+saya mau ganti nama wifi,GANGGUAN_PERANGKAT,seed_llm_v1
+modem berbunyi klik klik lalu mati,GANGGUAN_PERANGKAT,seed_llm_v1
+"kabel lan putus, butuh teknisi pasang ulang",GANGGUAN_PERANGKAT,seed_llm_v1
+modem rusak kak mohon diganti,GANGGUAN_PERANGKAT,seed_llm_v1
+perangkat indihome di rumah saya mati semua lampunya,GANGGUAN_PERANGKAT,seed_llm_v1
+ap tambahan dari indihome tidak menyala,GANGGUAN_PERANGKAT,seed_llm_v1
+stb sering restart sendiri,GANGGUAN_PERANGKAT,seed_llm_v1
+remote hilang mau minta yang baru,GANGGUAN_PERANGKAT,seed_llm_v1
+nama wifi berubah sendiri,GANGGUAN_PERANGKAT,seed_llm_v1
+laptop tidak menemukan jaringan wifi saya,GANGGUAN_PERANGKAT,seed_llm_v1
+modem sudah dicolok tapi tidak ada lampu,GANGGUAN_PERANGKAT,seed_llm_v1
+adaptor stb rusak,GANGGUAN_PERANGKAT,seed_llm_v1
+kabel fiber di dalam rumah ketekuk dekat modem,GANGGUAN_PERANGKAT,seed_llm_v1
+wifi tidak bisa diakses tamu padahal sudah dikasih password,GANGGUAN_PERANGKAT,seed_llm_v1
+minta teknisi cek perangkat di rumah,GANGGUAN_PERANGKAT,seed_llm_v1
+mesh wifi indihome mati,GANGGUAN_PERANGKAT,seed_llm_v1
+modem nyala sebentar lalu mati lagi,GANGGUAN_PERANGKAT,seed_llm_v1
+"tv indihome tidak ada gambar, kabel hdmi sudah benar",GANGGUAN_PERANGKAT,seed_llm_v1
+lampu modem mati semua padahal listrik nyala,GANGGUAN_PERANGKAT,seed_llm_v1
+saya butuh bantuan setting ulang modem,GANGGUAN_PERANGKAT,seed_llm_v1
+konek wifi selalu gagal di semua hp,GANGGUAN_PERANGKAT,seed_llm_v1
+mau bayar tagihan bulan ini,OUT_OF_SCOPE,seed_llm_v1
+berapa tagihan indihome saya,OUT_OF_SCOPE,seed_llm_v1
+kenapa tagihan bulan ini naik,OUT_OF_SCOPE,seed_llm_v1
+cara bayar tagihan lewat atm gimana,OUT_OF_SCOPE,seed_llm_v1
+mau pasang indihome baru di rumah,OUT_OF_SCOPE,seed_llm_v1
+berapa biaya pasang baru,OUT_OF_SCOPE,seed_llm_v1
+mau upgrade paket ke 100 mbps,OUT_OF_SCOPE,seed_llm_v1
+ada promo paket apa bulan ini,OUT_OF_SCOPE,seed_llm_v1
+mau berhenti langganan indihome,OUT_OF_SCOPE,seed_llm_v1
+cara cabut layanan indihome,OUT_OF_SCOPE,seed_llm_v1
+mau pindah alamat pemasangan,OUT_OF_SCOPE,seed_llm_v1
+bagaimana cara tukar poin myindihome,OUT_OF_SCOPE,seed_llm_v1
+jam buka grapari terdekat,OUT_OF_SCOPE,seed_llm_v1
+saya mau komplain soal denda keterlambatan,OUT_OF_SCOPE,seed_llm_v1
+bisa minta rincian tagihan,OUT_OF_SCOPE,seed_llm_v1
+tagihan saya dobel bulan ini,OUT_OF_SCOPE,seed_llm_v1
+mau downgrade paket karena kemahalan,OUT_OF_SCOPE,seed_llm_v1
+apakah ada paket khusus pelajar,OUT_OF_SCOPE,seed_llm_v1
+cara daftar akun myindihome,OUT_OF_SCOPE,seed_llm_v1
+saya mau ubah nama pemilik akun,OUT_OF_SCOPE,seed_llm_v1
+invoice bulan lalu belum masuk email,OUT_OF_SCOPE,seed_llm_v1
+minta nomor rekening untuk transfer pembayaran,OUT_OF_SCOPE,seed_llm_v1
+ada paket indihome plus netflix gak,OUT_OF_SCOPE,seed_llm_v1
+berapa harga paket 50 mbps,OUT_OF_SCOPE,seed_llm_v1
+cara mengganti nomor hp yang terdaftar,OUT_OF_SCOPE,seed_llm_v1
+saya mau tanya soal kontrak berlangganan,OUT_OF_SCOPE,seed_llm_v1
+mau tambah channel tv premium,OUT_OF_SCOPE,seed_llm_v1
+bisa bayar pakai gopay atau ovo,OUT_OF_SCOPE,seed_llm_v1
+tagihan sudah dibayar tapi status belum lunas,OUT_OF_SCOPE,seed_llm_v1
+cara cek nomor pelanggan indihome,OUT_OF_SCOPE,seed_llm_v1
+apakah bisa pasang di apartemen,OUT_OF_SCOPE,seed_llm_v1
+kapan jatuh tempo pembayaran,OUT_OF_SCOPE,seed_llm_v1
+saya mau ajukan keringanan pembayaran,OUT_OF_SCOPE,seed_llm_v1
+cara download aplikasi myindihome,OUT_OF_SCOPE,seed_llm_v1
+saya lupa nomor internet saya,OUT_OF_SCOPE,seed_llm_v1
+mau minta faktur pajak,OUT_OF_SCOPE,seed_llm_v1
+info lowongan kerja telkom,OUT_OF_SCOPE,seed_llm_v1
+apa beda paket dual play dan triple play,OUT_OF_SCOPE,seed_llm_v1
+cara menambah kuota fup,OUT_OF_SCOPE,seed_llm_v1
+saya mau isi survei kepuasan,OUT_OF_SCOPE,seed_llm_v1
+biaya cabut layanan berapa ya,OUT_OF_SCOPE,seed_llm_v1
+mau pindah ke paket tanpa telepon rumah,OUT_OF_SCOPE,seed_llm_v1
+saya ingin mengajukan pemasangan untuk kantor,OUT_OF_SCOPE,seed_llm_v1
+tolong kirim tagihan ke email saya,OUT_OF_SCOPE,seed_llm_v1
+apakah indihome ada di kota saya,OUT_OF_SCOPE,seed_llm_v1
+cara ganti metode pembayaran autodebet,OUT_OF_SCOPE,seed_llm_v1
+mau tanya promo hari kemerdekaan,OUT_OF_SCOPE,seed_llm_v1
+nomor call center indihome berapa,OUT_OF_SCOPE,seed_llm_v1
+minta kode voucher dari poin,OUT_OF_SCOPE,seed_llm_v1
+status pengajuan pasang baru saya bagaimana,OUT_OF_SCOPE,seed_llm_v1
+berapa lama proses pasang baru,OUT_OF_SCOPE,seed_llm_v1
+kenapa saya kena biaya tambahan,OUT_OF_SCOPE,seed_llm_v1
+saya mau beli modem sendiri boleh tidak,OUT_OF_SCOPE,seed_llm_v1
+langganan indihome bisa dibayar per tahun,OUT_OF_SCOPE,seed_llm_v1
+cara menghapus akun myindihome,OUT_OF_SCOPE,seed_llm_v1
+minta salinan kontrak berlangganan,OUT_OF_SCOPE,seed_llm_v1
+harga paket internet saja tanpa tv,OUT_OF_SCOPE,seed_llm_v1
+saya mau balik nama langganan ke anak,OUT_OF_SCOPE,seed_llm_v1
+apa syarat pasang indihome baru,OUT_OF_SCOPE,seed_llm_v1
+saya ingin menanyakan pengembalian dana,OUT_OF_SCOPE,seed_llm_v1
+ada diskon untuk pelanggan lama,OUT_OF_SCOPE,seed_llm_v1
+mau upgrade ke paket gamer,OUT_OF_SCOPE,seed_llm_v1
+pembayaran saya gagal di aplikasi,OUT_OF_SCOPE,seed_llm_v1
+cara lihat riwayat pembayaran,OUT_OF_SCOPE,seed_llm_v1
+boleh minta nomor sales indihome,OUT_OF_SCOPE,seed_llm_v1
+saya mau pasang telepon rumah tambahan,OUT_OF_SCOPE,seed_llm_v1
+rekomendasi paket untuk keluarga besar,OUT_OF_SCOPE,seed_llm_v1
+apakah bisa berlangganan bulanan tanpa kontrak,OUT_OF_SCOPE,seed_llm_v1
+mau tanya cara klaim garansi,OUT_OF_SCOPE,seed_llm_v1
+saya mau tutup sementara layanan karena pindah kota,OUT_OF_SCOPE,seed_llm_v1

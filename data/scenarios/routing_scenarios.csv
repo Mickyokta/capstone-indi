@@ -1,0 +1,19 @@
+id,service_no,messages,expected_final,expected_immediate,note
+S01,SVC-0247,internet mati total dari pagi|belum|belum|belum,ESCALATE,1,ONU LOS: physical fault
+S02,SVC-0471,gk bisa konek internet sama sekali lampu los merah|belum|belum|belum,ESCALATE,1,ONU LOS
+S03,SVC-0023,modem mati lampu power tidak nyala|belum|belum|belum,ESCALATE,1,Dying gasp: power loss at ONT
+S04,SVC-0041,internet mati|belum|belum|belum,ESCALATE,1,Dying gasp
+S05,SVC-0094,internet lemot banget dari kemarin|belum|belum|belum,ESCALATE,1,Weak Rx -25.7 dBm
+S06,SVC-0145,koneksi putus-putus terus|belum|belum|belum,ESCALATE,1,Weak Rx -26.2 dBm
+S07,SVC-0001,internet lemot banget|sudah normal,RESOLVED,,Healthy line; restart fixes it
+S08,SVC-0002,wifi tidak ada internet|belum|sudah bisa,RESOLVED,,Healthy line; solved at step 2
+S09,SVC-0003,inet putus2 terus min|belum|belum|belum,ESCALATE,0,Healthy optics but issue persists
+S10,SVC-0004,lupa password wifi|sudah berhasil,RESOLVED,,Device issue solved by customer
+S11,SVC-0005,mau bayar tagihan bulan ini,OUT_OF_SCOPE,,Billing
+S12,SVC-0006,mau upgrade paket internet,OUT_OF_SCOPE,,Package change
+S13,SVC-0007,halo kak|internet mati total|sudah normal,RESOLVED,,Greeting then complaint
+S14,SVC-0086,internet lambat terus|belum,ESCALATE,0,Isolation Forest SUSPECT: one step then escalate
+S15,SVC-0100,koneksi sering putus|sudah normal,RESOLVED,,SUSPECT line but step fixes it
+S16,SVC-0009,sinyal jelek|internet lambat|sudah normal,RESOLVED,,Vague first message needs clarification
+S17,SVC-0010,tolong kirim teknisi ke rumah,ESCALATE,1,Explicit technician request
+S18,SVC-0157,wifi lelet parah|belum|belum|belum,ESCALATE,1,Weak Rx -25.7 dBm

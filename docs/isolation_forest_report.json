@@ -1,0 +1,117 @@
+{
+  "n_train": 705,
+  "n_flagged": 36,
+  "flag_rate": 0.0511,
+  "score_quantiles": {
+    "0.5": -0.143,
+    "0.9": -0.0355,
+    "0.95": -0.0,
+    "0.99": 0.0664
+  },
+  "feature_medians_all": {
+    "onu_rx_dbm": -20.8,
+    "onu_tx_dbm": 2.34,
+    "olt_rx_dbm": -21.84,
+    "olt_tx_dbm": 3.76,
+    "fiber_length_m": 4205.0
+  },
+  "feature_medians_flagged": {
+    "onu_rx_dbm": -20.29,
+    "onu_tx_dbm": 2.46,
+    "olt_rx_dbm": -21.48,
+    "olt_tx_dbm": 5.06,
+    "fiber_length_m": 3656.5
+  },
+  "flagged_examples": [
+    {
+      "service_no": "SVC-0578",
+      "onu_rx_dbm": -14.63,
+      "onu_tx_dbm": 2.5,
+      "olt_rx_dbm": -14.79,
+      "olt_tx_dbm": 2.96,
+      "fiber_length_m": 6933.0,
+      "anomaly_score": 0.089
+    },
+    {
+      "service_no": "SVC-0627",
+      "onu_rx_dbm": -16.43,
+      "onu_tx_dbm": 2.99,
+      "olt_rx_dbm": -20.17,
+      "olt_tx_dbm": 5.62,
+      "fiber_length_m": 2122.0,
+      "anomaly_score": 0.0822
+    },
+    {
+      "service_no": "SVC-0068",
+      "onu_rx_dbm": -13.92,
+      "onu_tx_dbm": 2.14,
+      "olt_rx_dbm": -16.45,
+      "olt_tx_dbm": 5.23,
+      "fiber_length_m": 538.0,
+      "anomaly_score": 0.0741
+    },
+    {
+      "service_no": "SVC-0490",
+      "onu_rx_dbm": -24.81,
+      "onu_tx_dbm": 2.45,
+      "olt_rx_dbm": -28.53,
+      "olt_tx_dbm": 5.62,
+      "fiber_length_m": 3330.0,
+      "anomaly_score": 0.0712
+    },
+    {
+      "service_no": "SVC-0425",
+      "onu_rx_dbm": -16.06,
+      "onu_tx_dbm": 2.64,
+      "olt_rx_dbm": -18.92,
+      "olt_tx_dbm": 5.91,
+      "fiber_length_m": 4765.0,
+      "anomaly_score": 0.0706
+    },
+    {
+      "service_no": "SVC-0395",
+      "onu_rx_dbm": -20.36,
+      "onu_tx_dbm": 1.86,
+      "olt_rx_dbm": -21.97,
+      "olt_tx_dbm": 5.99,
+      "fiber_length_m": 8292.0,
+      "anomaly_score": 0.0676
+    },
+    {
+      "service_no": "SVC-0697",
+      "onu_rx_dbm": -15.23,
+      "onu_tx_dbm": 2.63,
+      "olt_rx_dbm": -17.85,
+      "olt_tx_dbm": 5.02,
+      "fiber_length_m": 288.0,
+      "anomaly_score": 0.0674
+    },
+    {
+      "service_no": "SVC-0122",
+      "onu_rx_dbm": -15.24,
+      "onu_tx_dbm": 2.32,
+      "olt_rx_dbm": -15.63,
+      "olt_tx_dbm": 5.08,
+      "fiber_length_m": 262.0,
+      "anomaly_score": 0.0664
+    },
+    {
+      "service_no": "SVC-0489",
+      "onu_rx_dbm": -15.14,
+      "onu_tx_dbm": 2.2,
+      "olt_rx_dbm": -7.7,
+      "olt_tx_dbm": 3.13,
+      "fiber_length_m": 442.0,
+      "anomaly_score": 0.0649
+    },
+    {
+      "service_no": "SVC-0100",
+      "onu_rx_dbm": -23.1,
+      "onu_tx_dbm": 2.55,
+      "olt_rx_dbm": -28.53,
+      "olt_tx_dbm": 5.27,
+      "fiber_length_m": 8298.0,
+      "anomaly_score": 0.0591
+    }
+  ]
+}

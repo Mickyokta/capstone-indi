@@ -1,0 +1,16 @@
+{
+  "intent_network": {
+    "n": 18,
+    "correct_routing_rate": 1.0,
+    "wrong_escalation_rate": 0.0,
+    "unnecessary_steps_total": 0,
+    "avg_turns": 1.72
+  },
+  "intent_only": {
+    "n": 18,
+    "correct_routing_rate": 0.5556,
+    "wrong_escalation_rate": 0.0,
+    "unnecessary_steps_total": 21,
+    "avg_turns": 2.89
+  }
+}

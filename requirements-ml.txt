@@ -1,0 +1,5 @@
+# Only needed to SERVE a fine-tuned IndoBERT locally (NLU_BACKEND=indobert).
+# Training itself runs on Google Colab / Kaggle GPU.
+# CPU-only torch on Windows:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
