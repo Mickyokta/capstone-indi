@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import select
@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.deps import get_chat_service
-from app.models import CustomerDevice, Intent, TroubleshootStep
+from app.models import ChatSession, CustomerDevice, Intent, TroubleshootStep
 from app.routers.tickets import build_diagnostic_summary
 from app.schemas import (
     CustomerProfileOut,
@@ -26,12 +26,20 @@ from app.schemas import (
 from app.services import responses as R
 from app.services.chat_service import ChatService
 from app.services.customers import build_customer_user, find_customer, resolve_service_no
+from app.services.dialogue import yes_no
 from app.services.preprocess import normalize
 
 router = APIRouter(tags=["mobile compatibility"])
 
 _REBOOT_RX = re.compile(r"\b(restart|reboot|soft-reboot)\b")
 _BILLING_RX = re.compile(r"\b(tagihan|bayar|pembayaran|billing|isolir|lunas|denda)\b")
+
+# Messages that only make sense as a reply to the previous bot message.
+_FOLLOW_UP_RX = re.compile(
+    r"^(belum|masih|tetap|gagal|sama saja|percuma|sudah|berhasil|normal|ya|iya|ok|oke|sip|aman|beres|lancar"
+    r"|tidak (berhasil|ada perubahan))\b"
+)
+_RESUME_WINDOW = timedelta(minutes=30)
 
 _INTENT_UI = {
     "NO_INTERNET": ("Gangguan Koneksi / Internet Mati Total", "HIGH"),
@@ -41,6 +49,29 @@ _INTENT_UI = {
     "OUT_OF_SCOPE": ("Panduan & Layanan Umum IndiHome", "LOW"),
     "UNCLASSIFIED": ("Keluhan Membutuhkan Klarifikasi", "LOW"),
 }
+
+
+def _resume_session_id(db: Session, service_no: str, text_norm: str) -> str | None:
+    """Find the chat a follow-up answer belongs to when the client sends no session_id.
+
+    The capstone-project Flutter app never sends session_id, so "belum" would
+    otherwise start a new conversation and never reach a ticket.
+    """
+    answer = yes_no(text_norm)
+    if answer is None or not _FOLLOW_UP_RX.search(text_norm):
+        return None
+    sess = db.scalars(
+        select(ChatSession)
+        .where(ChatSession.service_no == service_no, ChatSession.updated_at >= datetime.now(timezone.utc) - _RESUME_WINDOW)
+        .order_by(ChatSession.updated_at.desc())
+        .limit(1)
+    ).first()
+    if sess is None or sess.state not in {"TROUBLESHOOTING", "ESCALATED"}:
+        return None
+    if sess.state == "TROUBLESHOOTING" and answer == "NO":
+        # This client already displayed every step at once, so none are left to try.
+        sess.current_step = max(sess.max_steps - 1, 0)
+    return sess.id
 
 
 @router.post("/auth/login", response_model=LoginOut, summary="Login pelanggan demo (kompatibilitas mobile)")
@@ -75,7 +106,7 @@ def diagnose_issue(
 
     result = svc.handle_message(
         db,
-        session_id=body.session_id,
+        session_id=body.session_id or _resume_session_id(db, service_no, norm),
         service_no=service_no,
         text=body.text,
         customer_name=user.name,
@@ -137,6 +168,9 @@ def diagnose_issue(
         note = f" {R.SUSPECT_NOTE}" if d.line_status == "SUSPECT" else ""
         message = f"{ack}{note}"
         recommended_steps = steps[:1] if d.line_status == "SUSPECT" else steps
+        if d.step > 0:  # multi-turn client: show only the next step
+            message = "Baik Kak, mari coba langkah berikutnya."
+            recommended_steps = steps[d.step : d.step + 1]
     elif d.action == "CLARIFY":
         action_type = "CLARIFY"
         severity = "LOW"

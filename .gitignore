@@ -15,6 +15,7 @@ data/raw/*
 
 # Model artefacts (re-created by training scripts / Colab)
 models/*
+!models/random_forest_v2.pkl
 !models/.gitkeep
 
 # Secrets

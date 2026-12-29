@@ -195,3 +195,41 @@ def test_docs_openapi_and_swagger_in_sync(client):
     spec_line = next(line for line in html.splitlines() if line.startswith("const SPEC = "))
     embedded = json.loads(spec_line[len("const SPEC = ") : -1])
     assert set(embedded["paths"].keys()) == set(docs_spec["paths"].keys())
+
+
+def _diagnose(client, text, customer_id, **extra):
+    r = client.post("/api/v1/diagnose", json={"text": text, "customer_id": customer_id, **extra})
+    assert r.status_code == 200
+    return r.json()
+
+
+def test_mobile_follow_up_without_session_id_creates_ticket(client):
+    first = _diagnose(client, "internet lemot banget", "SVC-0002")
+    assert first["action"] == "TROUBLESHOOT"
+    second = _diagnose(client, "belum", "SVC-0002")
+    assert second["session_id"] == first["session_id"]
+    assert second["action_type"] == "CREATE_TICKET"
+    tickets = client.get("/api/v1/tickets?customer_id=SVC-0002").json()
+    assert second["ticket_data"]["ticket_number"] in [t["ticket_number"] for t in tickets]
+    # Repeating it must report the same ticket, not open another one.
+    assert _diagnose(client, "masih belum bisa", "SVC-0002")["action"] == "ALREADY_ESCALATED"
+    assert len(client.get("/api/v1/tickets?customer_id=SVC-0002").json()) == len(tickets)
+
+
+def test_mobile_new_complaint_and_other_customer_do_not_resume(client):
+    first = _diagnose(client, "internet lemot banget", "SVC-0003")
+    assert _diagnose(client, "belum", "SVC-0004")["session_id"] != first["session_id"]
+    assert _diagnose(client, "internet mati total", "SVC-0003")["session_id"] != first["session_id"]
+
+
+def test_mobile_resolved_without_session_id(client):
+    first = _diagnose(client, "internet lemot banget", "SVC-0005")
+    done = _diagnose(client, "sudah normal", "SVC-0005")
+    assert done["session_id"] == first["session_id"]
+    assert done["action"] == "RESOLVED"
+
+
+def test_mobile_with_session_id_walks_steps(client):
+    first = _diagnose(client, "internet lemot banget", "1224 8891 0341")
+    nxt = _diagnose(client, "belum", "1224 8891 0341", session_id=first["session_id"])
+    assert nxt["recommended_steps"] == first["recommended_steps"][1:2]
