@@ -21,7 +21,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Protocol
 
-from app.services.preprocess import normalize
+from app.services.preprocess import is_unreadable, normalize
 from app.services.rf_features import MODEL_FEATURES_V2, extract_rf_features
 
 log = logging.getLogger(__name__)
@@ -172,6 +172,11 @@ class HybridClassifier:
 # --------------------------------------------------------------------------- #
 # IndoBERT
 # --------------------------------------------------------------------------- #
+# Customers use "ONT" for the modem, but the training data has few examples, so
+# IndoBERT rejects "ont mati" as off-topic. It sees the familiar word instead.
+_ONT = re.compile(r"\b(?:modem )?ont(?: modem)?\b")
+
+
 class IndoBERTClassifier:
     """Fine-tuned IndoBERT sequence classifier loaded from a local folder.
 
@@ -192,9 +197,15 @@ class IndoBERTClassifier:
         self.model = AutoModelForSequenceClassification.from_pretrained(model_dir).to(self.device).eval()
         self.id2label = {int(k): v for k, v in self.model.config.id2label.items()}
         self.max_length = max_length
+        self.vocab = frozenset(self.tokenizer.get_vocab())
 
     def predict(self, text: str) -> Prediction:
-        norm = normalize(text)
+        if is_unreadable(text, self.vocab):
+            # Same result as the keyword model without a hit: low confidence, so the bot asks to clarify.
+            flat = round(1 / len(self.id2label), 4)
+            return Prediction(intent="OUT_OF_SCOPE", confidence=flat,
+                              scores=dict.fromkeys(self.id2label.values(), flat), model=self.name)
+        norm = _ONT.sub("modem", normalize(text))
         enc = self.tokenizer(norm, truncation=True, max_length=self.max_length, return_tensors="pt").to(self.device)
         with self._torch.no_grad():
             logits = self.model(**enc).logits[0]

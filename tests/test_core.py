@@ -11,7 +11,7 @@ from app.services.anomaly import AnomalyDetector, LineDiagnosis, normalize_dbm
 from app.services.dialogue import DialogueConfig, SessionSnapshot, decide, yes_no
 from app.services.nlu import HybridClassifier, KeywordClassifier, Prediction, RandomForestClassifierNLU
 from app.services.outage import OutageInfo
-from app.services.preprocess import normalize
+from app.services.preprocess import is_unreadable, normalize
 
 ROOT = Path(__file__).resolve().parent.parent
 STEPS = {"NO_INTERNET": ["s1", "s2", "s3"], "INTERNET_LAMBAT": ["l1", "l2"], "GANGGUAN_PERANGKAT": ["p1"]}
@@ -46,6 +46,16 @@ def test_keyword_classifier(text, intent):
     p = KeywordClassifier().predict(text)
     assert p.intent == intent
     assert p.confidence >= 0.6
+
+
+@pytest.mark.parametrize("text", ["asdf qwerty", "zxcvbnm", "wkwkwk", "hahahaha", "???", "12345", "modar xqzt pfkx"])
+def test_unreadable_text(text):
+    assert is_unreadable(text, {"halo", "saya", "modar", "wkwkwk", "hahahaha"})
+
+
+@pytest.mark.parametrize("text", ["halo", "los merah", "intrnet mti", "interner lemott", "wfi xqzt pfkx", "gk bs", "netflix buffering terus"])
+def test_readable_text(text):
+    assert not is_unreadable(text, {"halo", "saya", "los"})
 
 
 def test_keyword_low_confidence_when_no_hit():
@@ -185,3 +195,10 @@ def test_random_forest_and_hybrid_nlu():
     assert hyb.predict("mau bayar tagihan bulan ini").intent == "OUT_OF_SCOPE"
     assert hyb.predict("Tolong restart modem saya dari jauh.").intent == "GANGGUAN_PERANGKAT"
     assert hyb.predict("Koneksi Wi-Fi sangat lambat dan buffering").intent == "INTERNET_LAMBAT"
+
+
+@pytest.mark.parametrize("text,seen", [("ont mati", "modem mati"), ("modem ont rusak", "modem rusak"), ("kontrak", "kontrak")])
+def test_indobert_reads_ont_as_modem(text, seen):
+    from app.services.nlu import _ONT
+
+    assert _ONT.sub("modem", text) == seen

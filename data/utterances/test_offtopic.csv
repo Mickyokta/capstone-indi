@@ -1,0 +1,37 @@
+text,intent,source
+aku lapar,OUT_OF_SCOPE,offtopic_llm_v1
+kucing saya lucu,OUT_OF_SCOPE,offtopic_llm_v1
+nonton film yuk,OUT_OF_SCOPE,offtopic_llm_v1
+saya ngantuk,OUT_OF_SCOPE,offtopic_llm_v1
+besok hujan ga,OUT_OF_SCOPE,offtopic_llm_v1
+anak saya sakit,OUT_OF_SCOPE,offtopic_llm_v1
+motor saya mogok,OUT_OF_SCOPE,offtopic_llm_v1
+mobil saya rusak,OUT_OF_SCOPE,offtopic_llm_v1
+kulkas saya mati,OUT_OF_SCOPE,offtopic_llm_v1
+lampu kamar mati,OUT_OF_SCOPE,offtopic_llm_v1
+hp saya hilang,OUT_OF_SCOPE,offtopic_llm_v1
+jalanan macet banget,OUT_OF_SCOPE,offtopic_llm_v1
+saya lagi sedih,OUT_OF_SCOPE,offtopic_llm_v1
+lagi apa,OUT_OF_SCOPE,offtopic_llm_v1
+kamu siapa,OUT_OF_SCOPE,offtopic_llm_v1
+sepatu saya basah,OUT_OF_SCOPE,offtopic_llm_v1
+kakak saya menikah besok,OUT_OF_SCOPE,offtopic_llm_v1
+ibu masak rendang,OUT_OF_SCOPE,offtopic_llm_v1
+timnas menang tadi malam,OUT_OF_SCOPE,offtopic_llm_v1
+dompet saya ketinggalan,OUT_OF_SCOPE,offtopic_llm_v1
+pesawat saya delay,OUT_OF_SCOPE,offtopic_llm_v1
+kepala saya pusing dari pagi,OUT_OF_SCOPE,offtopic_llm_v1
+baju saya kotor,OUT_OF_SCOPE,offtopic_llm_v1
+ayam goreng enak,OUT_OF_SCOPE,offtopic_llm_v1
+beli sepatu,OUT_OF_SCOPE,offtopic_llm_v1
+resep nasi goreng,OUT_OF_SCOPE,offtopic_llm_v1
+siapa presiden indonesia,OUT_OF_SCOPE,offtopic_llm_v1
+harga cabai hari ini,OUT_OF_SCOPE,offtopic_llm_v1
+makan apa ya,OUT_OF_SCOPE,offtopic_llm_v1
+bola tadi malam skor berapa,OUT_OF_SCOPE,offtopic_llm_v1
+cara membuat kue,OUT_OF_SCOPE,offtopic_llm_v1
+rekomendasi hotel di bali,OUT_OF_SCOPE,offtopic_llm_v1
+jadwal kereta ke bandung,OUT_OF_SCOPE,offtopic_llm_v1
+berapa harga emas sekarang,OUT_OF_SCOPE,offtopic_llm_v1
+siapa penemu listrik,OUT_OF_SCOPE,offtopic_llm_v1
+terjemahkan ke bahasa inggris,OUT_OF_SCOPE,offtopic_llm_v1

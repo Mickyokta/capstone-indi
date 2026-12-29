@@ -1,0 +1,110 @@
+text,intent,source
+internet mati,NO_INTERNET,extra_llm_v2
+los merah,NO_INTERNET,extra_llm_v2
+wifi tidak ada internet,NO_INTERNET,extra_llm_v2
+lampu los nyala merah,NO_INTERNET,extra_llm_v2
+tidak ada koneksi sama sekali,NO_INTERNET,extra_llm_v2
+internet rumah mati dari subuh,NO_INTERNET,extra_llm_v2
+wifi lambat banget,INTERNET_LAMBAT,extra_llm_v2
+internet saya pelan,INTERNET_LAMBAT,extra_llm_v2
+lemot dari pagi,INTERNET_LAMBAT,extra_llm_v2
+loading terus dari tadi,INTERNET_LAMBAT,extra_llm_v2
+buka instagram lama banget,INTERNET_LAMBAT,extra_llm_v2
+wifi di kamar pelan banget,INTERNET_LAMBAT,extra_llm_v2
+internet lemot tiap malam,INTERNET_LAMBAT,extra_llm_v2
+download film lama banget,INTERNET_LAMBAT,extra_llm_v2
+upload tugas lambat sekali,INTERNET_LAMBAT,extra_llm_v2
+kecepatan jauh di bawah paket,INTERNET_LAMBAT,extra_llm_v2
+main game ngelag terus,INTERNET_LAMBAT,extra_llm_v2
+streaming bola buffering terus,INTERNET_LAMBAT,extra_llm_v2
+speedtest cuma 3 mbps,INTERNET_LAMBAT,extra_llm_v2
+kirim file lewat email lama banget,INTERNET_LAMBAT,extra_llm_v2
+internet kantor saya lambat hari ini,INTERNET_LAMBAT,extra_llm_v2
+youtube lama kebukanya,INTERNET_LAMBAT,extra_llm_v2
+wifi putus nyambung,KONEKSI_TIDAK_STABIL,extra_llm_v2
+internet saya putus terus,KONEKSI_TIDAK_STABIL,extra_llm_v2
+koneksi tidak stabil dari kemarin,KONEKSI_TIDAK_STABIL,extra_llm_v2
+wifi hilang timbul,KONEKSI_TIDAK_STABIL,extra_llm_v2
+sering putus kalau malam,KONEKSI_TIDAK_STABIL,extra_llm_v2
+internet kadang jalan kadang tidak,KONEKSI_TIDAK_STABIL,extra_llm_v2
+tiap lima menit wifi putus,KONEKSI_TIDAK_STABIL,extra_llm_v2
+sinyal wifi naik turun,KONEKSI_TIDAK_STABIL,extra_llm_v2
+koneksi putus lagi putus lagi,KONEKSI_TIDAK_STABIL,extra_llm_v2
+zoom sering keluar sendiri karena internet putus,KONEKSI_TIDAK_STABIL,extra_llm_v2
+internet putus sebentar lalu nyambung lagi,KONEKSI_TIDAK_STABIL,extra_llm_v2
+kalau hujan internetnya putus putus,KONEKSI_TIDAK_STABIL,extra_llm_v2
+wifi sebentar ada sebentar hilang,KONEKSI_TIDAK_STABIL,extra_llm_v2
+lagi main game koneksinya putus terus,KONEKSI_TIDAK_STABIL,extra_llm_v2
+tadi normal sekarang putus putus lagi,KONEKSI_TIDAK_STABIL,extra_llm_v2
+jaringan di rumah tidak stabil,KONEKSI_TIDAK_STABIL,extra_llm_v2
+modem saya mati,GANGGUAN_PERANGKAT,extra_llm_v2
+router saya rusak,GANGGUAN_PERANGKAT,extra_llm_v2
+stb saya rusak,GANGGUAN_PERANGKAT,extra_llm_v2
+modem kena air,GANGGUAN_PERANGKAT,extra_llm_v2
+"modem jatuh, sekarang tidak menyala",GANGGUAN_PERANGKAT,extra_llm_v2
+adaptor modem hilang,GANGGUAN_PERANGKAT,extra_llm_v2
+remote stb hilang,GANGGUAN_PERANGKAT,extra_llm_v2
+lampu power ont tidak menyala,GANGGUAN_PERANGKAT,extra_llm_v2
+port lan di modem patah,GANGGUAN_PERANGKAT,extra_llm_v2
+modem bunyi berdengung terus,GANGGUAN_PERANGKAT,extra_llm_v2
+tombol power modem patah,GANGGUAN_PERANGKAT,extra_llm_v2
+kipas angin saya rusak,OUT_OF_SCOPE,extra_llm_v2
+mesin cuci saya bocor,OUT_OF_SCOPE,extra_llm_v2
+ac kamar tidak dingin,OUT_OF_SCOPE,extra_llm_v2
+rem sepeda saya blong,OUT_OF_SCOPE,extra_llm_v2
+jam tangan saya mati,OUT_OF_SCOPE,extra_llm_v2
+kompor di dapur tidak menyala,OUT_OF_SCOPE,extra_llm_v2
+ban mobil kempes,OUT_OF_SCOPE,extra_llm_v2
+helm saya hilang,OUT_OF_SCOPE,extra_llm_v2
+kacamata saya patah,OUT_OF_SCOPE,extra_llm_v2
+pompa air rumah tidak jalan,OUT_OF_SCOPE,extra_llm_v2
+setrika saya rusak total,OUT_OF_SCOPE,extra_llm_v2
+kunci rumah ketinggalan di kantor,OUT_OF_SCOPE,extra_llm_v2
+printer kantor macet kertasnya,OUT_OF_SCOPE,extra_llm_v2
+tas saya sobek,OUT_OF_SCOPE,extra_llm_v2
+keran kamar mandi bocor terus,OUT_OF_SCOPE,extra_llm_v2
+lampu motor saya putus,OUT_OF_SCOPE,extra_llm_v2
+blender saya tidak mau nyala,OUT_OF_SCOPE,extra_llm_v2
+perut saya sakit dari kemarin,OUT_OF_SCOPE,extra_llm_v2
+badan saya demam dari tadi malam,OUT_OF_SCOPE,extra_llm_v2
+saya capek banget hari ini,OUT_OF_SCOPE,extra_llm_v2
+gigi saya sakit terus,OUT_OF_SCOPE,extra_llm_v2
+mata saya merah,OUT_OF_SCOPE,extra_llm_v2
+adik saya batuk terus,OUT_OF_SCOPE,extra_llm_v2
+saya haus,OUT_OF_SCOPE,extra_llm_v2
+saya kangen rumah,OUT_OF_SCOPE,extra_llm_v2
+lagi galau nih,OUT_OF_SCOPE,extra_llm_v2
+saya bosan di rumah,OUT_OF_SCOPE,extra_llm_v2
+aku kesal banget sama dia,OUT_OF_SCOPE,extra_llm_v2
+kurang tidur semalam,OUT_OF_SCOPE,extra_llm_v2
+antrean di bank lama banget,OUT_OF_SCOPE,extra_llm_v2
+busnya lambat datang,OUT_OF_SCOPE,extra_llm_v2
+kereta saya telat terus,OUT_OF_SCOPE,extra_llm_v2
+jalan ke kantor banjir,OUT_OF_SCOPE,extra_llm_v2
+hubungan saya putus nyambung,OUT_OF_SCOPE,extra_llm_v2
+baru putus sama pacar,OUT_OF_SCOPE,extra_llm_v2
+harga saham naik turun terus,OUT_OF_SCOPE,extra_llm_v2
+cuaca kadang panas kadang hujan,OUT_OF_SCOPE,extra_llm_v2
+paket belanja saya belum sampai,OUT_OF_SCOPE,extra_llm_v2
+kurirnya lama banget,OUT_OF_SCOPE,extra_llm_v2
+ojeknya tidak datang datang,OUT_OF_SCOPE,extra_llm_v2
+nilai ujian saya turun,OUT_OF_SCOPE,extra_llm_v2
+larinya pelan banget,OUT_OF_SCOPE,extra_llm_v2
+ikan saya mati semua,OUT_OF_SCOPE,extra_llm_v2
+tanaman di depan rumah layu,OUT_OF_SCOPE,extra_llm_v2
+burung saya lepas,OUT_OF_SCOPE,extra_llm_v2
+anjing tetangga berisik,OUT_OF_SCOPE,extra_llm_v2
+nasi sudah matang,OUT_OF_SCOPE,extra_llm_v2
+kemarin habis liburan ke pantai,OUT_OF_SCOPE,extra_llm_v2
+film tadi malam seru,OUT_OF_SCOPE,extra_llm_v2
+tim saya kalah lagi,OUT_OF_SCOPE,extra_llm_v2
+lagunya enak didengar,OUT_OF_SCOPE,extra_llm_v2
+besok saya ujian,OUT_OF_SCOPE,extra_llm_v2
+saya lagi di jalan,OUT_OF_SCOPE,extra_llm_v2
+hari ini ulang tahun ibu,OUT_OF_SCOPE,extra_llm_v2
+sudah makan belum,OUT_OF_SCOPE,extra_llm_v2
+ayo main futsal,OUT_OF_SCOPE,extra_llm_v2
+tidur dulu ya,OUT_OF_SCOPE,extra_llm_v2
+ngopi yuk,OUT_OF_SCOPE,extra_llm_v2
+capek,OUT_OF_SCOPE,extra_llm_v2
+mager,OUT_OF_SCOPE,extra_llm_v2
