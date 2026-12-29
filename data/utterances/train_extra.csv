@@ -1,0 +1,111 @@
+text,intent,source
+los nya merah kak dari subuh,NO_INTERNET,extra_llm_v1
+lampu los merah terus padahal modem udah dimatiin nyalain,NO_INTERNET,extra_llm_v1
+di modem ada lampu merah tulisannya los,NO_INTERNET,extra_llm_v1
+"indikator los merah, wifi ga ada internetnya",NO_INTERNET,extra_llm_v1
+"min los merah nih, minta tolong dicek jaringannya",NO_INTERNET,extra_llm_v1
+lampu los kelap kelip merah abis hujan angin semalem,NO_INTERNET,extra_llm_v1
+modem huawei saya los merah kedip,NO_INTERNET,extra_llm_v1
+"modem fiberhome lampu los nyala, lampu pon mati",NO_INTERNET,extra_llm_v1
+ont zte los nya merah ga ilang ilang,NO_INTERNET,extra_llm_v1
+"lampu pon padam, los merah",NO_INTERNET,extra_llm_v1
+"pon kedip terus los merah, internet gabisa",NO_INTERNET,extra_llm_v1
+los merah udah 2 hari belum ada teknisi,NO_INTERNET,extra_llm_v1
+habis mati listrik lampu los jadi merah,NO_INTERNET,extra_llm_v1
+sinyal optik hilang kata modemnya,NO_INTERNET,extra_llm_v1
+"tidak ada sinyal fiber ke modem, los menyala",NO_INTERNET,extra_llm_v1
+kabel fiber luar rumah putus ketarik mobil box,NO_INTERNET,extra_llm_v1
+kabel indihome di jalan putus kesenggol truk sampah,NO_INTERNET,extra_llm_v1
+kabel dropcore putus kena layangan,NO_INTERNET,extra_llm_v1
+kabel optik dari tiang ke rumah jatuh ke jalan,NO_INTERNET,extra_llm_v1
+kabel hitam indihome yang dari tiang putus,NO_INTERNET,extra_llm_v1
+"kabel fo di plafon rusak dimakan tikus, wifi mati semua",NO_INTERNET,extra_llm_v1
+kabel fiber kepotong tukang waktu renovasi,NO_INTERNET,extra_llm_v1
+tetangga nebang pohon kena kabel indihome sampai putus,NO_INTERNET,extra_llm_v1
+galian di depan rumah bikin kabel fiber putus,NO_INTERNET,extra_llm_v1
+"kabel indihome kebakar di tiang, internet serumah mati",NO_INTERNET,extra_llm_v1
+"sambungan fiber di odp kayaknya lepas, los merah",NO_INTERNET,extra_llm_v1
+satu gang los merah semua kak,NO_INTERNET,extra_llm_v1
+"lampu internet di modem mati, yang nyala cuma los merah",NO_INTERNET,extra_llm_v1
+modem nyala normal tapi losnya merah,NO_INTERNET,extra_llm_v1
+"power hijau, los merah, ga bisa internetan",NO_INTERNET,extra_llm_v1
+"internet saya diisolir, cara bukanya gimana",OUT_OF_SCOPE,extra_llm_v1
+kena isolir padahal cuma telat sehari,OUT_OF_SCOPE,extra_llm_v1
+layanan saya di isolir karena belum bayar,OUT_OF_SCOPE,extra_llm_v1
+muncul halaman isolir pas buka browser,OUT_OF_SCOPE,extra_llm_v1
+tiap buka web diarahkan ke halaman tagihan telkom,OUT_OF_SCOPE,extra_llm_v1
+wifi keblokir gara gara nunggak bulan lalu,OUT_OF_SCOPE,extra_llm_v1
+"internet diputus karena telat bayar, udah saya lunasi",OUT_OF_SCOPE,extra_llm_v1
+kapan isolir dibuka setelah pembayaran,OUT_OF_SCOPE,extra_llm_v1
+sudah bayar tunggakan tapi masih status isolir,OUT_OF_SCOPE,extra_llm_v1
+tolong buka isolir nomor saya,OUT_OF_SCOPE,extra_llm_v1
+buka blokir internet setelah bayar berapa lama,OUT_OF_SCOPE,extra_llm_v1
+internet dimatikan karena tagihan belum lunas,OUT_OF_SCOPE,extra_llm_v1
+"nunggak 2 bulan, apa langsung diputus internetnya",OUT_OF_SCOPE,extra_llm_v1
+layanan dinonaktifkan sementara karena tagihan,OUT_OF_SCOPE,extra_llm_v1
+ada tulisan segera lakukan pembayaran waktu mau browsing,OUT_OF_SCOPE,extra_llm_v1
+akun indihome saya terblokir belum bayar,OUT_OF_SCOPE,extra_llm_v1
+"pembayaran telat, internet ga bisa dipakai sampai lunas ya",OUT_OF_SCOPE,extra_llm_v1
+notif isolir muncul terus padahal udah transfer,OUT_OF_SCOPE,extra_llm_v1
+denda keterlambatan buka isolir berapa,OUT_OF_SCOPE,extra_llm_v1
+internet saya ditutup sementara karena jatuh tempo,OUT_OF_SCOPE,extra_llm_v1
+minta dispensasi biar ga diisolir dulu,OUT_OF_SCOPE,extra_llm_v1
+"lupa bayar indihome, sekarang koneksinya diblokir",OUT_OF_SCOPE,extra_llm_v1
+bisa nyicil tunggakan supaya internet aktif lagi,OUT_OF_SCOPE,extra_llm_v1
+cek status isolir pelanggan,OUT_OF_SCOPE,extra_llm_v1
+"nomor kontak saya udah berubah, updatenya lewat mana",OUT_OF_SCOPE,extra_llm_v1
+ubah alamat email akun myindihome,OUT_OF_SCOPE,extra_llm_v1
+cuaca jakarta hari ini gimana,OUT_OF_SCOPE,extra_llm_v1
+tolong bikinin puisi dong,OUT_OF_SCOPE,extra_llm_v1
+plasa telkom buka jam berapa,OUT_OF_SCOPE,extra_llm_v1
+mau lapor sales yang nipu,OUT_OF_SCOPE,extra_llm_v1
+"semua lampu modem mati, ga ada yang nyala",GANGGUAN_PERANGKAT,extra_llm_v1
+modem ga mau hidup walau udah ganti colokan,GANGGUAN_PERANGKAT,extra_llm_v1
+adaptor modem panas terus bau gosong,GANGGUAN_PERANGKAT,extra_llm_v1
+"modem jatuh, casingnya pecah",GANGGUAN_PERANGKAT,extra_llm_v1
+modem kesiram air ga bisa nyala,GANGGUAN_PERANGKAT,extra_llm_v1
+modem hang harus dicabut dulu baru normal,GANGGUAN_PERANGKAT,extra_llm_v1
+modem suka restart sendiri,GANGGUAN_PERANGKAT,extra_llm_v1
+tombol power modem copot,GANGGUAN_PERANGKAT,extra_llm_v1
+port lan 2 di modem ga jalan,GANGGUAN_PERANGKAT,extra_llm_v1
+colokan lan di modem longgar,GANGGUAN_PERANGKAT,extra_llm_v1
+"kabel lan ke komputer rusak, minta ganti",GANGGUAN_PERANGKAT,extra_llm_v1
+kabel power modem putus,GANGGUAN_PERANGKAT,extra_llm_v1
+lampu wlan di modem ga nyala,GANGGUAN_PERANGKAT,extra_llm_v1
+nama wifi indihome saya ilang dari daftar,GANGGUAN_PERANGKAT,extra_llm_v1
+"lupa password wifi, cara gantinya gimana",GANGGUAN_PERANGKAT,extra_llm_v1
+stb stuck di logo indihome,GANGGUAN_PERANGKAT,extra_llm_v1
+stb ga bisa nyala lampunya merah,GANGGUAN_PERANGKAT,extra_llm_v1
+remote stb ga respon padahal baterai baru,GANGGUAN_PERANGKAT,extra_llm_v1
+modem udah tua minta ditukar baru,GANGGUAN_PERANGKAT,extra_llm_v1
+antena modem patah,GANGGUAN_PERANGKAT,extra_llm_v1
+sebentar konek sebentar enggak,KONEKSI_TIDAK_STABIL,extra_llm_v1
+zoom sering kelempar pas meeting,KONEKSI_TIDAK_STABIL,extra_llm_v1
+tiap 10 menit wifinya lepas sendiri,KONEKSI_TIDAK_STABIL,extra_llm_v1
+internet on off on off dari kemarin,KONEKSI_TIDAK_STABIL,extra_llm_v1
+koneksi suka ngedrop kalau malam terus balik lagi,KONEKSI_TIDAK_STABIL,extra_llm_v1
+game sering reconnecting,KONEKSI_TIDAK_STABIL,extra_llm_v1
+kalau hujan internetnya ilang timbul,KONEKSI_TIDAK_STABIL,extra_llm_v1
+video call putus terus tiap 5 menit,KONEKSI_TIDAK_STABIL,extra_llm_v1
+sinyal wifi hilang muncul terus,KONEKSI_TIDAK_STABIL,extra_llm_v1
+kadang bisa kadang engga internetnya,KONEKSI_TIDAK_STABIL,extra_llm_v1
+vpn kantor sering disconnect di wifi rumah,KONEKSI_TIDAK_STABIL,extra_llm_v1
+koneksi putus sebentar terus nyambung lagi berkali kali,KONEKSI_TIDAK_STABIL,extra_llm_v1
+wifi sering lepas dari hp padahal deket modem,KONEKSI_TIDAK_STABIL,extra_llm_v1
+tiap sore koneksinya nyambung putus,KONEKSI_TIDAK_STABIL,extra_llm_v1
+live streaming saya keputus mulu,KONEKSI_TIDAK_STABIL,extra_llm_v1
+wifi 5 ghz saya kok pelan banget,INTERNET_LAMBAT,extra_llm_v1
+"yang 2.4 ghz lemot, yang 5 ghz lumayan",INTERNET_LAMBAT,extra_llm_v1
+buka google aja lama banget loadingnya,INTERNET_LAMBAT,extra_llm_v1
+zoom gambarnya pecah pecah karena internet pelan,INTERNET_LAMBAT,extra_llm_v1
+netflix muter muter terus,INTERNET_LAMBAT,extra_llm_v1
+langganan 50 mbps cuma dapet 3 mbps,INTERNET_LAMBAT,extra_llm_v1
+kirim lampiran email aja nunggunya lama,INTERNET_LAMBAT,extra_llm_v1
+ping ml merah terus,INTERNET_LAMBAT,extra_llm_v1
+"tiktok ga muter muter, lemot parah",INTERNET_LAMBAT,extra_llm_v1
+kalau malam lemotnya minta ampun,INTERNET_LAMBAT,extra_llm_v1
+download game 1 gb seharian ga kelar,INTERNET_LAMBAT,extra_llm_v1
+internet jalan tapi pelan kayak siput,INTERNET_LAMBAT,extra_llm_v1
+youtube cuma kuat 240p,INTERNET_LAMBAT,extra_llm_v1
+hasil speedtest jauh di bawah paket,INTERNET_LAMBAT,extra_llm_v1
+lemot banget padahal cuma 2 hp yang konek,INTERNET_LAMBAT,extra_llm_v1
